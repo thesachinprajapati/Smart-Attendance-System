@@ -1,0 +1,26 @@
+# Python cache files
+__pycache__/
+*.pyc
+
+# Virtual environments
+venv/
+env/
+
+# VS Code settings
+.vscode/
+
+# Jupyter notebooks checkpoints
+.ipynb_checkpoints/
+
+# Attendance output files
+attendance.csv
+
+student_data.csv
+
+# Environment variables
+.env
+
+# System files
+.DS_Store
+Thumbs.db
+user_photos/
